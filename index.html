@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>SESO Auditum — Pruebas Específicas para CaseWare IDEA</title>
+    <meta
+      name="description"
+      content="Suite de pruebas de auditoría que se ejecutan sobre CaseWare IDEA. 32 pruebas en 6 áreas: compras, inventarios, planillas, cuentas por cobrar, activos fijos y bancos."
+    />
+
+    <!-- Open Graph, para cuando compartan el enlace -->
+    <meta property="og:title" content="SESO Auditum — Pruebas Específicas IDEA" />
+    <meta
+      property="og:description"
+      content="32 pruebas de auditoría, seis áreas, un solo motor: CaseWare IDEA."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Fira+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./estilos.css" />
+  </head>
+  <body>
+    <!-- Grano fotográfico: quita la esterilidad digital -->
+    <div class="ruido" aria-hidden="true"></div>
+
+    <!-- Cursor personalizado (solo puntero fino) -->
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-punto" aria-hidden="true"></div>
+
+    <!-- Preloader: la primera impresión -->
+    <div class="preloader" aria-hidden="true">
+      <div class="preloader__marca">
+        <span class="preloader__conteo">00</span>
+        <span class="preloader__nombre">SESO AUDITUM</span>
+      </div>
+      <div class="preloader__barra"><span></span></div>
+    </div>
+
+    <!-- Navegación que se oculta al bajar y reaparece al subir -->
+    <header class="nav" id="nav">
+      <a href="#inicio" class="nav__marca" data-magnetico>
+        <span class="nav__glifo">◭</span> SESO Auditum
+      </a>
+      <nav class="nav__enlaces">
+        <a href="#que-es">Qué es</a>
+        <a href="#areas">Pruebas</a>
+        <a href="#flujo">Cómo funciona</a>
+        <a href="#ventajas">Ventajas</a>
+      </nav>
+      <a href="#contacto" class="nav__cta" data-magnetico>Solicitar acceso</a>
+    </header>
+
+    <main>
+      <!-- ============================ HERO ============================ -->
+      <section class="hero" id="inicio">
+        <div class="hero__fondo" aria-hidden="true">
+          <span class="hero__orbe hero__orbe--1"></span>
+          <span class="hero__orbe hero__orbe--2"></span>
+          <div class="hero__rejilla"></div>
+        </div>
+
+        <div class="hero__contenido">
+          <p class="hero__kicker" data-revelar>
+            <span class="punto"></span> Auditoría asistida · CaseWare IDEA
+          </p>
+          <h1 class="hero__titulo">
+            <span class="linea" data-titulo>Las pruebas de auditoría,</span>
+            <span class="linea" data-titulo>por fin <em>dinámicas.</em></span>
+          </h1>
+          <p class="hero__bajada" data-revelar>
+            Elegís la prueba, señalás tus datos y <strong>IDEA hace todo el
+            cálculo</strong>. 32 pruebas específicas, seis áreas, un solo clic —
+            sin escribir una sola macro.
+          </p>
+          <div class="hero__acciones" data-revelar>
+            <a href="#contacto" class="boton boton--primario" data-magnetico>
+              Solicitar acceso
+              <svg viewBox="0 0 24 24" class="boton__flecha"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#que-es" class="boton boton--fantasma" data-magnetico>Ver de qué se trata</a>
+          </div>
+
+          <dl class="hero__cifras" data-revelar>
+            <div><dt>32</dt><dd>pruebas</dd></div>
+            <div><dt>6</dt><dd>áreas</dd></div>
+            <div><dt>1</dt><dd>motor: IDEA</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__scroll" aria-hidden="true"><span></span>desliza</div>
+      </section>
+
+      <!-- ========================= QUÉ ES ============================ -->
+      <section class="seccion que-es" id="que-es">
+        <div class="seccion__cabecera">
+          <span class="seccion__indice">01</span>
+          <h2 class="seccion__titulo" data-titulo>
+            Antes eran macros. Ahora es una aplicación.
+          </h2>
+        </div>
+        <div class="que-es__cuerpo">
+          <p class="que-es__lead" data-revelar>
+            Cada prueba de auditoría vivía en una macro escrita a mano, con las
+            bases y los campos quemados dentro. Cambiar de cliente significaba
+            reescribirla.
+          </p>
+          <p data-revelar>
+            <strong>SESO Auditum</strong> generaliza esas pruebas: la misma prueba
+            sirve para cualquier base y cualquier campo, porque los eliges vos al
+            momento de correrla. La aplicación orquesta; el cálculo lo sigue
+            ejecutando CaseWare IDEA, exactamente como lo haría un auditor a mano
+            — pero en segundos y sin margen de error de tipeo.
+          </p>
+        </div>
+      </section>
+
+      <!-- ====================== CAPTURA / SHOWCASE =================== -->
+      <section class="showcase" data-revelar>
+        <div class="showcase__marco">
+          <div class="showcase__barra" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <img
+            src="./assets/captura-catalogo.png"
+            alt="Catálogo de pruebas de SESO Auditum conectado a CaseWare IDEA"
+            loading="lazy"
+          />
+        </div>
+        <p class="showcase__pie">
+          La app detecta sola cuando cambiás de proyecto en IDEA y recarga las
+          tablas — sin que pulses nada.
+        </p>
+      </section>
+
+      <!-- ========================= ÁREAS ============================= -->
+      <section class="seccion areas" id="areas">
+        <div class="seccion__cabecera">
+          <span class="seccion__indice">02</span>
+          <h2 class="seccion__titulo" data-titulo>Seis áreas, treinta y dos pruebas</h2>
+        </div>
+
+        <div class="areas__rejilla">
+          <article class="area" style="--tinte: #fb923c" data-revelar>
+            <header><span class="area__num">1</span><h3>Compras</h3></header>
+            <ul>
+              <li>Pagos duplicados por factura u orden de compra</li>
+              <li>Acumulación de compras por proveedor</li>
+              <li>Baja ejecución presupuestaria por departamento</li>
+              <li>Facturas anteriores a la orden de compra</li>
+              <li>Compras fragmentadas</li>
+              <li>Días entre la orden y el ingreso del bien</li>
+            </ul>
+          </article>
+
+          <article class="area" style="--tinte: #2dd4bf" data-revelar>
+            <header><span class="area__num">2</span><h3>Inventarios</h3></header>
+            <ul>
+              <li>Rentabilidad por producto</li>
+              <li>Artículos de lento movimiento</li>
+              <li>Rotación de inventario</li>
+              <li>Existencias en negativo</li>
+              <li>Códigos o descripciones duplicadas</li>
+            </ul>
+          </article>
+
+          <article class="area" style="--tinte: #c4b5fd" data-revelar>
+            <header><span class="area__num">3</span><h3>Planillas</h3></header>
+            <ul>
+              <li>Horas extras pagadas por empleado</li>
+              <li>Vacaciones acumuladas por empleado</li>
+              <li>Variaciones en el pago de salarios</li>
+              <li>Pagos de planilla duplicados</li>
+              <li>Errores de cálculo en el pago</li>
+            </ul>
+          </article>
+
+          <article class="area" style="--tinte: #4ade80" data-revelar>
+            <header><span class="area__num">4</span><h3>Cuentas por cobrar</h3></header>
+            <ul>
+              <li>Antigüedad de los saldos</li>
+              <li>Días entre aprobación y desembolso</li>
+              <li>Días entre solicitud y desembolso</li>
+              <li>Diferencias en intereses moratorios</li>
+              <li>Clientes que exceden su límite de crédito</li>
+              <li>Notas de crédito emitidas en el mes</li>
+            </ul>
+          </article>
+
+          <article class="area" style="--tinte: #fcd34d" data-revelar>
+            <header><span class="area__num">5</span><h3>Activos fijos</h3></header>
+            <ul>
+              <li>Variaciones en el cálculo de depreciaciones</li>
+              <li>Activos sin tarjeta de responsabilidad</li>
+              <li>Activos sin valor en libros que aún se deprecian</li>
+              <li>Inconsistencias en la tasa de depreciación</li>
+              <li>Descripciones insuficientes</li>
+              <li>Acumulados por tarjeta de responsabilidad</li>
+            </ul>
+          </article>
+
+          <article class="area" style="--tinte: #7dd3fc" data-revelar>
+            <header><span class="area__num">6</span><h3>Bancos</h3></header>
+            <ul>
+              <li>Cuentas sin movimientos en el último año</li>
+              <li>Estadísticas de transferencias por cuenta</li>
+              <li>Variaciones en saldos mensuales</li>
+              <li>Saldos en rojo</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ========================= FLUJO ============================= -->
+      <section class="seccion flujo" id="flujo">
+        <div class="seccion__cabecera">
+          <span class="seccion__indice">03</span>
+          <h2 class="seccion__titulo" data-titulo>Seis pasos, un solo control de calidad</h2>
+        </div>
+        <p class="flujo__intro" data-revelar>
+          El orden no es capricho: hay un punto de control <em>antes</em> de tocar
+          IDEA. Si algo está mal configurado, la app lo detiene y te lo explica —
+          en vez de fallar a medias sobre tus datos.
+        </p>
+
+        <ol class="pasos">
+          <li class="paso" data-revelar>
+            <span class="paso__num">01</span>
+            <h3>Elegir</h3>
+            <p>Armás la cola con las pruebas que querés correr. Podés repetir una para aplicarla a tablas distintas.</p>
+          </li>
+          <li class="paso" data-revelar>
+            <span class="paso__num">02</span>
+            <h3>Configurar</h3>
+            <p>Señalás las bases y los campos. La app sugiere el mapeo y te dice qué tan seguro es cada uno.</p>
+          </li>
+          <li class="paso" data-revelar>
+            <span class="paso__num">03</span>
+            <h3>Comprobar</h3>
+            <p>Valida que las bases existan, que los campos sean del tipo correcto y que nada pise tus datos. Sin escribir nada.</p>
+          </li>
+          <li class="paso" data-revelar>
+            <span class="paso__num">04</span>
+            <h3>Ejecutar</h3>
+            <p>IDEA corre las pruebas. Ves el progreso paso a paso y podés cancelar.</p>
+          </li>
+          <li class="paso" data-revelar>
+            <span class="paso__num">05</span>
+            <h3>Resultados</h3>
+            <p>Conteos, salidas y avisos de cada prueba, listos para revisar.</p>
+          </li>
+          <li class="paso" data-revelar>
+            <span class="paso__num">06</span>
+            <h3>Documentar</h3>
+            <p>Generás los papeles de trabajo de la corrida, con su constancia de ejecución.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ======================== VENTAJAS ========================== -->
+      <section class="seccion ventajas" id="ventajas">
+        <div class="seccion__cabecera">
+          <span class="seccion__indice">04</span>
+          <h2 class="seccion__titulo" data-titulo>Por qué es distinta</h2>
+        </div>
+        <div class="ventajas__rejilla">
+          <article class="ventaja" data-revelar>
+            <span class="ventaja__icono">⧉</span>
+            <h3>Totalmente dinámica</h3>
+            <p>Una prueba, cualquier base, cualquier campo. Nada quemado en el código.</p>
+          </article>
+          <article class="ventaja" data-revelar>
+            <span class="ventaja__icono">◎</span>
+            <h3>Se entera sola</h3>
+            <p>Si cambiás de proyecto o importás una tabla en IDEA, la app lo detecta y recarga.</p>
+          </article>
+          <article class="ventaja" data-revelar>
+            <span class="ventaja__icono">✓</span>
+            <h3>Valida antes de correr</h3>
+            <p>Un campo del tipo equivocado se detiene en la comprobación, no dentro de IDEA.</p>
+          </article>
+          <article class="ventaja" data-revelar>
+            <span class="ventaja__icono">⚖</span>
+            <h3>Papeles listos</h3>
+            <p>Excel, Word, presentación y dashboard salen de la misma corrida, sin copiar y pegar.</p>
+          </article>
+          <article class="ventaja" data-revelar>
+            <span class="ventaja__icono">◐</span>
+            <h3>Claro y oscuro</h3>
+            <p>Interfaz pensada para jornadas largas, en el tema que prefieras.</p>
+          </article>
+          <article class="ventaja" data-revelar>
+            <span class="ventaja__icono">⬇</span>
+            <h3>Un solo instalador</h3>
+            <p>Todo empaquetado. El compañero hace doble clic; no necesita instalar Python ni nada.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ======================== CONTACTO ========================== -->
+      <section class="seccion contacto" id="contacto">
+        <div class="contacto__caja" data-revelar>
+          <p class="contacto__kicker"><span class="punto"></span> Acceso por invitación</p>
+          <h2 class="contacto__titulo" data-titulo>¿Querés probarla?</h2>
+          <p class="contacto__texto">
+            Todavía no hay descarga abierta. Escribime y te cuento cómo obtenerla,
+            qué necesitás y en qué está.
+          </p>
+          <a href="#" class="boton boton--primario boton--grande" id="btn-correo" data-magnetico>
+            Escribime por correo
+            <svg viewBox="0 0 24 24" class="boton__flecha"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <p class="contacto__requisitos">
+            Requiere <strong>Windows</strong> y <strong>CaseWare IDEA</strong> instalado.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <span class="pie__marca">◭ SESO Auditum</span>
+      <span class="pie__nota">Pruebas Específicas para CaseWare IDEA</span>
+      <span class="pie__anio" id="anio"></span>
+    </footer>
+
+    <!-- Librerías de la skill: GSAP (timeline + scroll), Lenis (scroll suave), SplitType (tipografía) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.14/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/split-type/0.3.4/index.umd.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
