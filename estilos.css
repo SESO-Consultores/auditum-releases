@@ -264,6 +264,9 @@ a {
 .boton:hover .boton__flecha {
   transform: translateX(4px);
 }
+.boton:hover .boton__flecha--bajar {
+  transform: translateY(3px);
+}
 .boton--primario {
   background: linear-gradient(120deg, var(--azul), var(--azul-vivo));
   color: #fff;
@@ -720,6 +723,13 @@ a {
   max-width: 34rem;
   margin: 0 auto 2.2rem;
   color: var(--texto-2);
+}
+.contacto__acciones {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
 }
 .contacto__requisitos {
   margin-top: 1.5rem;

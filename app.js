@@ -10,10 +10,9 @@
 const CONFIG = {
   // El correo del botón "Escribime". Cámbialo si no es el correcto.
   correo: 'informatica@sesosa.net',
-  asunto: 'Quiero probar SESO Auditum (Pruebas Específicas IDEA)',
+  asunto: 'Consulta sobre SESO Auditum (Pruebas Específicas IDEA)',
   cuerpo:
-    'Hola, vi la página de SESO Auditum y me interesa probarla. ' +
-    'Cuéntame cómo obtener acceso.',
+    'Hola, vi la página de SESO Auditum y tengo una consulta: ',
 };
 
 /* ---------------------------------------------------------------- Correo */
