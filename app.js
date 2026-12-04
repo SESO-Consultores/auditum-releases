@@ -24,6 +24,31 @@ const CONFIG = {
   if (boton) boton.setAttribute('href', enlace);
 })();
 
+/* ------------------------------------------------------------ Descarga */
+// Los botones bajan el instalador directo, no la página de la release: el
+// canal estable firmado ya trae su URL. Si no se puede leer, se quedan
+// apuntando a la última release, que también sirve.
+(async function enlazarDescarga() {
+  const botones = document.querySelectorAll('[data-descarga]');
+  if (!botones.length) return;
+  try {
+    const respuesta = await fetch('canal/estable.json', { cache: 'no-store' });
+    if (!respuesta.ok) return;
+    const { carga } = await respuesta.json();
+    const bytes = Uint8Array.from(atob(carga), (c) => c.charCodeAt(0));
+    const { version, url, tamano } = JSON.parse(new TextDecoder().decode(bytes));
+    const prefijo = 'https://github.com/SESO-Consultores/auditum-releases/releases/download/';
+    if (typeof url !== 'string' || !url.startsWith(prefijo)) return;
+    const megas = tamano ? ` · ${Math.round(tamano / 1048576)} MB` : '';
+    botones.forEach((boton) => {
+      boton.setAttribute('href', url);
+      boton.setAttribute('title', `Descargar SESO Auditum ${version}${megas}`);
+    });
+  } catch {
+    /* Sin canal: queda el enlace a la release. */
+  }
+})();
+
 /* ------------------------------------------------------------------ Año */
 document.getElementById('anio').textContent = new Date().getFullYear();
 
